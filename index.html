@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deepan Cars | Car Rental Across Tamil Nadu</title>
+<style>
+:root{--navy:#101d35;--blue:#1769e0;--gold:#ffbd45;--bg:#f4f7fc;--ink:#1c2940}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:var(--navy);color:#fff;padding:16px 6%;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.brand{font-size:25px;font-weight:800}.brand span{color:var(--gold)}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:14px}
+button,.btn{border:0;border-radius:9px;padding:12px 17px;background:var(--gold);color:#18243a;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+.hero{padding:72px 6%;background:linear-gradient(110deg,rgba(8,22,45,.94),rgba(8,22,45,.58)),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff}
+.hero h1{font-size:clamp(34px,5vw,58px);max-width:720px;margin:0 0 14px}.hero p{font-size:18px;max-width:650px;line-height:1.65}
+.wrap{max-width:1120px;margin:auto;padding:42px 18px}.title{font-size:29px;margin:0 0 8px}.muted{color:#65738b;line-height:1.6}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:22px}
+.card{background:#fff;border-radius:15px;padding:22px;box-shadow:0 5px 22px #172b4d12;overflow:hidden}.card h3{margin-top:0}.icon{font-size:32px}.car-photo{width:calc(100% + 44px);height:165px;object-fit:cover;display:block;margin:-22px -22px 18px;border-radius:15px 15px 0 0}
+.steps{counter-reset:step}.steps .card{border-top:4px solid var(--gold)}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+label{font-size:13px;font-weight:700;display:block;margin-bottom:6px}input,select,textarea{width:100%;padding:12px;border:1px solid #d4dce9;border-radius:8px;font:inherit;background:#fff}
+.full{grid-column:1/-1}.submit{background:var(--blue);color:white;padding:14px 20px;font-size:16px}.notice{background:#fff6df;border-left:4px solid var(--gold);padding:14px;border-radius:7px;margin-top:16px;font-size:13px;line-height:1.5}
+#status{margin-top:16px;padding:14px;border-radius:9px;display:none;line-height:1.6}#status.success{display:block;background:#e8f7ee;color:#145b32}#status.error{display:block;background:#fff0f0;color:#8b1e1e}
+footer{background:var(--navy);color:#dce5f4;text-align:center;padding:25px}
+@media(max-width:600px){header{position:static}.hero{padding:50px 6%}.wrap{padding:32px 15px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand">DEEPAN <span>CARS</span></div>
+ <nav><a href="#home" data-en="Home" data-ta="முகப்பு">Home</a><a href="#services" data-en="Services" data-ta="சேவைகள்">Services</a><a href="#cars" data-en="Car Types" data-ta="கார் வகைகள்">Car Types</a><a href="#booking" data-en="Book Now" data-ta="முன்பதிவு">Book Now</a><a href="#contact" data-en="Contact" data-ta="தொடர்பு">Contact</a></nav>
+ <button id="langBtn" type="button">தமிழ்</button>
+</header>
+<section class="hero" id="home">
+ <h1 data-en="Travel anywhere in Tamil Nadu with comfort." data-ta="தமிழ்நாடு முழுவதும் வசதியாகப் பயணம் செய்யுங்கள்.">Travel anywhere in Tamil Nadu with comfort.</h1>
+ <p data-en="Book a car for family trips, business travel, airport transfers and outstation journeys. Choose Self Drive or a car with a Driver." data-ta="குடும்பப் பயணம், அலுவலகப் பயணம், விமான நிலையப் பயணம் மற்றும் வெளியூர் பயணங்களுக்கு காரை முன்பதிவு செய்யுங்கள். நீங்களே ஓட்டலாம் அல்லது ஓட்டுநருடன் செல்லலாம்.">Book a car for family trips, business travel, airport transfers and outstation journeys. Choose Self Drive or a car with a Driver.</p>
+ <a class="btn" href="#booking" data-en="Book Your Car" data-ta="காரை முன்பதிவு செய்யுங்கள்">Book Your Car</a>
+</section>
+<main>
+<section class="wrap" id="services">
+ <h2 class="title" data-en="Our Services" data-ta="எங்கள் சேவைகள்">Our Services</h2>
+ <p class="muted" data-en="Flexible travel options for your plans across Tamil Nadu." data-ta="தமிழ்நாடு முழுவதும் உங்கள் பயணத் திட்டங்களுக்கு ஏற்ற வசதியான சேவைகள்.">Flexible travel options for your plans across Tamil Nadu.</p>
+ <div class="grid">
+  <article class="card"><div class="icon">🔑</div><h3 data-en="Self Drive" data-ta="நீங்களே ஓட்டுங்கள்">Self Drive</h3><p class="muted" data-en="Drive the car yourself, subject to valid licence and rental eligibility checks." data-ta="செல்லுபடியாகும் ஓட்டுநர் உரிமம் மற்றும் வாடகைத் தகுதி சரிபார்ப்புக்கு உட்பட்டு நீங்களே காரை ஓட்டலாம்.">Drive the car yourself, subject to valid licence and rental eligibility checks.</p></article>
+  <article class="card"><div class="icon">🧑‍✈️</div><h3 data-en="With Driver" data-ta="ஓட்டுநருடன்">With Driver</h3><p class="muted" data-en="Relax while a driver takes you to your destination." data-ta="ஓட்டுநர் உங்களை உங்கள் இலக்கிற்கு அழைத்துச் செல்லும்போது நிம்மதியாகப் பயணம் செய்யுங்கள்.">Relax while a driver takes you to your destination.</p></article>
+  <article class="card"><div class="icon">🛣️</div><h3 data-en="Outstation Trips" data-ta="வெளியூர் பயணங்கள்">Outstation Trips</h3><p class="muted" data-en="Plan one-way or round trips between towns and cities." data-ta="ஊர்கள் மற்றும் நகரங்களுக்கு இடையே ஒருவழி அல்லது இருவழிப் பயணங்களைத் திட்டமிடுங்கள்.">Plan one-way or round trips between towns and cities.</p></article>
+ </div>
+</section>
+<section class="wrap" id="cars">
+ <h2 class="title" data-en="Choose a Car Type" data-ta="கார் வகையைத் தேர்வு செய்யுங்கள்">Choose a Car Type</h2>
+ <p class="muted" data-en="Select the category that suits your trip. Exact model, availability and price will be confirmed before booking." data-ta="உங்கள் பயணத்திற்கு ஏற்ற வகையைத் தேர்வு செய்யுங்கள். முன்பதிவுக்கு முன் சரியான மாடல், கிடைக்கும் நிலை மற்றும் விலை உறுதி செய்யப்படும்.">Select the category that suits your trip. Exact model, availability and price will be confirmed before booking.</p>
+ <div class="grid">
+  <article class="card"><img class="car-photo" src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=85" alt="Modern compact car" loading="lazy"><div class="icon">🚗</div><h3>Hatchback</h3><p class="muted" data-en="A practical choice for city rides and small families." data-ta="நகரப் பயணம் மற்றும் சிறிய குடும்பங்களுக்கு ஏற்றது.">A practical choice for city rides and small families.</p></article>
+  <article class="card"><img class="car-photo" src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=85" alt="Modern sedan car" loading="lazy"><div class="icon">🚘</div><h3>Sedan</h3><p class="muted" data-en="Extra comfort for family and business travel." data-ta="குடும்ப மற்றும் அலுவலகப் பயணங்களுக்கு கூடுதல் வசதி.">Extra comfort for family and business travel.</p></article>
+  <article class="card"><img class="car-photo" src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=85" alt="SUV vehicle" loading="lazy"><div class="icon">🚙</div><h3>SUV / MUV</h3><p class="muted" data-en="More seating and luggage space for group trips." data-ta="குழுப் பயணங்களுக்கு அதிக இருக்கை மற்றும் பொருள் வைக்கும் இடம்.">More seating and luggage space for group trips.</p></article>
+ </div>
+</section>
+<section class="wrap">
+ <h2 class="title" data-en="How Booking Works" data-ta="முன்பதிவு செய்வது எப்படி?">How Booking Works</h2>
+ <div class="grid steps">
+  <article class="card"><h3 data-en="1. Send your details" data-ta="1. விவரங்களை அனுப்புங்கள்">1. Send your details</h3><p class="muted" data-en="Fill in the booking form with your travel dates and locations." data-ta="பயண தேதி மற்றும் இடங்களை முன்பதிவு படிவத்தில் நிரப்புங்கள்.">Fill in the booking form with your travel dates and locations.</p></article>
+  <article class="card"><h3 data-en="2. We check availability" data-ta="2. கார் கிடைப்பதைச் சரிபார்ப்போம்">2. We check availability</h3><p class="muted" data-en="The business confirms the vehicle, final price and terms with you." data-ta="கார், இறுதி விலை மற்றும் விதிமுறைகளை நிறுவனம் உங்களிடம் உறுதி செய்யும்.">The business confirms the vehicle, final price and terms with you.</p></article>
+  <article class="card"><h3 data-en="3. Booking confirmation" data-ta="3. முன்பதிவு உறுதி">3. Booking confirmation</h3><p class="muted" data-en="Your booking is confirmed only after the business contacts you." data-ta="நிறுவனம் உங்களைத் தொடர்புகொண்டு உறுதி செய்த பிறகே முன்பதிவு உறுதியாகும்.">Your booking is confirmed only after the business contacts you.</p></article>
+ </div>
+</section>
+<section class="wrap" id="booking">
+ <div class="card">
+  <h2 class="title" data-en="Car Booking Request" data-ta="கார் முன்பதிவு கோரிக்கை">Car Booking Request</h2>
+  <p class="muted" data-en="Complete every required field. When you submit, this page will show your request summary and save it in this browser." data-ta="தேவையான அனைத்து விவரங்களையும் நிரப்புங்கள். சமர்ப்பித்ததும் கோரிக்கை விவரம் காட்டப்பட்டு இந்த browser-ல் சேமிக்கப்படும்.">Complete every required field. When you submit, this page will show your request summary and save it in this browser.</p>
+  <form id="bookingForm">
+   <div><label for="name" data-en="Full Name *" data-ta="முழுப் பெயர் *">Full Name *</label><input id="name" required maxlength="70" autocomplete="name" placeholder="Enter your name"></div>
+   <div><label for="phone" data-en="Mobile Number *" data-ta="மொபைல் எண் *">Mobile Number *</label><input id="phone" required type="tel" inputmode="numeric" pattern="[0-9+\-\s]{10,15}" maxlength="15" autocomplete="tel" placeholder="10-digit mobile number"></div>
+   <div><label for="type" data-en="Booking Type *" data-ta="முன்பதிவு வகை *">Booking Type *</label><select id="type" required><option value="Self Drive">Self Drive / நீங்களே ஓட்டுவது</option><option value="With Driver">With Driver / ஓட்டுநருடன்</option></select></div>
+   <div><label for="car" data-en="Car Category *" data-ta="கார் வகை *">Car Category *</label><select id="car" required><option>Hatchback</option><option>Sedan</option><option>SUV / MUV</option></select></div>
+   <div><label for="pickup" data-en="Pickup City / Location *" data-ta="கார் எடுக்கும் இடம் *">Pickup City / Location *</label><input id="pickup" required placeholder="e.g. Madurai"></div>
+   <div><label for="drop" data-en="Destination *" data-ta="செல்லும் இடம் *">Destination *</label><input id="drop" required placeholder="e.g. Chennai"></div>
+   <div><label for="date" data-en="Pickup Date *" data-ta="பயணம் தொடங்கும் தேதி *">Pickup Date *</label><input id="date" type="date" required></div>
+   <div><label for="return" data-en="Return Date *" data-ta="திரும்பும் தேதி *">Return Date *</label><input id="return" type="date" required></div>
+   <div><label for="time" data-en="Pickup Time *" data-ta="புறப்படும் நேரம் *">Pickup Time *</label><input id="time" type="time" required></div>
+   <div><label for="passengers" data-en="Number of Passengers *" data-ta="பயணிகள் எண்ணிக்கை *">Number of Passengers *</label><input id="passengers" type="number" min="1" max="15" value="1" required></div>
+   <div class="full"><label for="notes" data-en="Additional Requests" data-ta="கூடுதல் கோரிக்கைகள்">Additional Requests</label><textarea id="notes" rows="3" maxlength="500" placeholder="Any special requests?"></textarea></div>
+   <div class="full"><button class="submit" type="submit" data-en="Submit Booking Request" data-ta="முன்பதிவு கோரிக்கையைச் சமர்ப்பிக்கவும்">Submit Booking Request</button></div>
+  </form>
+  <div id="status" role="status" aria-live="polite"></div>
+  <div class="notice" data-en="Important: After submitting the form, tap “Send Booking on WhatsApp” to send your trip details to Deepan Cars. Your booking is confirmed only after the team contacts you." data-ta="முக்கியம்: படிவத்தைச் சமர்ப்பித்த பிறகு “Send Booking on WhatsApp” பொத்தானை அழுத்தி உங்கள் பயண விவரங்களை Deepan Cars-க்கு அனுப்புங்கள். குழுவினர் தொடர்புகொண்டு உறுதி செய்த பிறகே முன்பதிவு உறுதியாகும்.">Important: After submitting the form, tap “Send Booking on WhatsApp” to send your trip details to Deepan Cars. Your booking is confirmed only after the team contacts you.</div>
+ </div>
+</section>
+
+<section class="wrap" id="manage">
+ <div class="card">
+  <h2 class="title">Booking Management / முன்பதிவு நிர்வாகம்</h2>
+  <p class="muted">இந்த browser-ல் வந்த booking requests இங்கே தெரியும். கார் கிடைப்பதைச் சரிபார்த்த பிறகு மட்டும் “Confirm Booking” அழுத்துங்கள்.</p>
+  <button type="button" id="refreshBookings">Refresh Bookings / புதுப்பிக்கவும்</button>
+  <div id="bookingList" class="grid" style="margin-top:18px"></div>
+  <div class="notice">Browser-local demo: இந்தப் பட்டியல் இதே browser மற்றும் device-ல் மட்டுமே இருக்கும். வேறு customer phone-ல் வரும் bookings இங்கே தானாக வராது. எல்லா customer bookings-ஐ ஒரே இடத்தில் நிர்வகிக்க online database/server தேவை.</div>
+ </div>
+</section>
+<section class="wrap" id="contact">
+ <h2 class="title" data-en="Service Across Tamil Nadu" data-ta="தமிழ்நாடு முழுவதும் சேவை">Service Across Tamil Nadu</h2>
+ <p class="muted" data-en="Request a pickup in Chennai, Coimbatore, Madurai, Tiruchirappalli, Salem, Tirunelveli, Thoothukudi, Kanyakumari or another Tamil Nadu location. Service is subject to vehicle availability." data-ta="சென்னை, கோயம்புத்தூர், மதுரை, திருச்சி, சேலம், திருநெல்வேலி, தூத்துக்குடி, கன்னியாகுமரி அல்லது தமிழ்நாட்டின் வேறு இடங்களில் pickup கோரலாம். கார் கிடைப்பதைப் பொறுத்து சேவை வழங்கப்படும்.">Request a pickup in Chennai, Coimbatore, Madurai, Tiruchirappalli, Salem, Tirunelveli, Thoothukudi, Kanyakumari or another Tamil Nadu location. Service is subject to vehicle availability.</p>
+ <div class="grid"><article class="card"><h3 data-en="Need help?" data-ta="உதவி வேண்டுமா?">Need help?</h3><p class="muted" data-en="Call / WhatsApp: +91 85258 46440. Tap below to contact Deepan Cars." data-ta="Website வெளியிடுவதற்கு முன் அழைக்க / WhatsApp செய்ய: +91 85258 46440. Deepan Cars-ஐத் தொடர்புகொள்ள கீழே அழுத்துங்கள்.">Call / WhatsApp: +91 85258 46440. Tap below to contact Deepan Cars.</p></article></div>
+</section>
+</main>
+<footer>© 2026 DEEPAN CARS · Tamil Nadu · <span data-en="Travel with confidence" data-ta="நம்பிக்கையுடன் பயணம் செய்யுங்கள்">Travel with confidence</span></footer>
+<script>
+const form=document.getElementById('bookingForm'),statusBox=document.getElementById('status');
+const today=new Date();const localToday=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+const pickupDate=document.getElementById('date'),returnDate=document.getElementById('return');
+pickupDate.min=localToday;returnDate.min=localToday;
+pickupDate.addEventListener('change',()=>{returnDate.min=pickupDate.value||localToday;if(returnDate.value&&returnDate.value<pickupDate.value)returnDate.value=pickupDate.value;});
+form.addEventListener('submit',e=>{
+ e.preventDefault();statusBox.className='';statusBox.style.display='none';
+ if(!form.reportValidity())return;
+ if(returnDate.value<pickupDate.value){statusBox.className='error';statusBox.textContent='Return date must be the same as or later than pickup date.';return;}
+ const data={reference:'DC'+Date.now().toString().slice(-8),createdAt:new Date().toLocaleString(),bookingStatus:'Pending',name:document.getElementById('name').value.trim(),phone:document.getElementById('phone').value.trim(),type:document.getElementById('type').value,car:document.getElementById('car').value,pickup:document.getElementById('pickup').value.trim(),drop:document.getElementById('drop').value.trim(),date:pickupDate.value,returnDate:returnDate.value,time:document.getElementById('time').value,passengers:document.getElementById('passengers').value,notes:document.getElementById('notes').value.trim()};
+ if(!data.name||!data.pickup||!data.drop){statusBox.className='error';statusBox.textContent='Please complete all required fields.';return;}
+ try{const saved=JSON.parse(localStorage.getItem('deepanCarsRequests')||'[]');saved.push(data);localStorage.setItem('deepanCarsRequests',JSON.stringify(saved));}
+ catch(err){statusBox.className='error';statusBox.textContent='Could not save this request in your browser. Please check browser storage settings and try again.';return;}
+ renderBookings();
+ statusBox.className='success';
+ statusBox.innerHTML='<strong>Booking request created! / முன்பதிவு கோரிக்கை உருவாக்கப்பட்டது!</strong><br>Reference ID: <strong>'+data.reference+'</strong><br>Name: '+escapeHtml(data.name)+'<br>Route: '+escapeHtml(data.pickup)+' → '+escapeHtml(data.drop)+'<br>Dates: '+data.date+' to '+data.returnDate+'<br>Type: '+escapeHtml(data.type)+' · '+escapeHtml(data.car)+'<br><br><strong>Note:</strong> This is a request only. The car is not confirmed until Deepan Cars contacts you.';
+ const whatsappNumber='918525846440';
+ const whatsappMessage=`DEEPAN CARS BOOKING REQUEST\\nReference: ${data.reference}\\nName: ${data.name}\\nMobile: ${data.phone}\\nBooking: ${data.type}\\nCar: ${data.car}\\nPickup: ${data.pickup}\\nDestination: ${data.drop}\\nPickup date: ${data.date}\\nReturn date: ${data.returnDate}\\nPickup time: ${data.time}\\nPassengers: ${data.passengers}\\nExtra details: ${data.notes||'None'}`;
+ const waLink=document.createElement('a');
+ waLink.href='https://wa.me/'+whatsappNumber+'?text='+encodeURIComponent(whatsappMessage);
+ waLink.target='_blank';waLink.rel='noopener noreferrer';waLink.className='btn';
+ waLink.style.marginTop='12px';waLink.textContent='Send Booking on WhatsApp / WhatsApp-ல் அனுப்பவும்';
+ statusBox.appendChild(document.createElement('br'));statusBox.appendChild(waLink);
+ statusBox.style.display='block';statusBox.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+function renderBookings(){
+ const host=document.getElementById('bookingList'); if(!host)return;
+ let items=[]; try{items=JSON.parse(localStorage.getItem('deepanCarsRequests')||'[]');}catch(e){}
+ host.innerHTML='';
+ if(!items.length){host.innerHTML='<p class="muted">No booking requests saved in this browser yet. / இன்னும் booking கோரிக்கைகள் இல்லை.</p>';return;}
+ items.slice().reverse().forEach(item=>{
+  const card=document.createElement('article');card.className='card';
+  const state=item.bookingStatus||'Pending';
+  card.innerHTML=`<h3>${escapeHtml(item.reference||'Booking')}</h3>
+   <p><strong>Status:</strong> ${escapeHtml(state)}</p>
+   <p><strong>Customer:</strong> ${escapeHtml(item.name||'')}</p>
+   <p><strong>Mobile:</strong> ${escapeHtml(item.phone||'')}</p>
+   <p><strong>Trip:</strong> ${escapeHtml(item.pickup||'')} → ${escapeHtml(item.drop||'')}</p>
+   <p><strong>Dates:</strong> ${escapeHtml(item.date||'')} to ${escapeHtml(item.returnDate||'')}</p>
+   <p><strong>Car:</strong> ${escapeHtml(item.car||'')} · ${escapeHtml(item.type||'')}</p>`;
+  if(state==='Pending'){
+   const confirm=document.createElement('button');confirm.type='button';confirm.textContent='Confirm Booking / முன்பதிவை உறுதி செய்';
+   confirm.addEventListener('click',()=>updateBooking(item.reference,'Confirmed'));
+   confirm.style.background='#198754';confirm.style.color='white';
+   const reject=document.createElement('button');reject.type='button';reject.textContent='Cancel Request / ரத்து செய்';reject.style.marginLeft='8px';
+   reject.addEventListener('click',()=>updateBooking(item.reference,'Cancelled'));
+   card.append(confirm,reject);
+  } else {
+   const badge=document.createElement('p');badge.textContent=state==='Confirmed'?'Booking confirmed in this browser.':'Request cancelled.';card.append(badge);
+   if(state==='Confirmed'){
+    const notify=document.createElement('a');notify.className='btn';notify.style.marginTop='8px';
+    notify.target='_blank';notify.rel='noopener noreferrer';
+    notify.href='https://wa.me/'+String(item.phone||'').replace(/\D/g,'')+'?text='+encodeURIComponent('Your DEEPAN CARS booking '+item.reference+' is confirmed. Thank you!');
+    notify.textContent='Notify Customer on WhatsApp';card.append(notify);
+   }
+  }
+  host.append(card);
+ });
+}
+function updateBooking(reference,newStatus){
+ try{
+  const items=JSON.parse(localStorage.getItem('deepanCarsRequests')||'[]');
+  const found=items.find(x=>x.reference===reference);
+  if(!found)return;
+  found.bookingStatus=newStatus;found.updatedAt=new Date().toLocaleString();
+  localStorage.setItem('deepanCarsRequests',JSON.stringify(items));
+  renderBookings();
+ }catch(e){alert('Could not update booking in this browser.');}
+}
+document.getElementById('refreshBookings')?.addEventListener('click',renderBookings);
+
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+renderBookings();
+let tamil=false;document.getElementById('langBtn').addEventListener('click',()=>{tamil=!tamil;document.documentElement.lang=tamil?'ta':'en';document.querySelectorAll('[data-en]').forEach(el=>el.textContent=tamil?el.dataset.ta:el.dataset.en);document.getElementById('langBtn').textContent=tamil?'English':'தமிழ்';});
+</script>
+</body></html>
